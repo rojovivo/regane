@@ -2,6 +2,8 @@
 
 Explica a los participantes del Estudio REGANE cómo instalar y usar la app. Publicada en <https://rojovivo.github.io/regane/>.
 
+Página y app independientes, no oficiales, creadas para ayudar a participantes del Estudio REGANE.
+
 La app está en [regane-ingesta-app](https://github.com/rojovivo/regane-ingesta-app). Su dirección no debe cambiar: los registros de cada participante están ligados a ella.
 
 - Es una página estática: basta con abrir `index.html`. Lo que se fusiona en `main` se publica.

@@ -200,6 +200,11 @@ video {
   margin-top: 1.75rem;
 }
 
+.no-oficial {
+  max-width: 28rem;
+  margin-top: 1.25rem;
+}
+
 .qr {
   display: none;
 }
