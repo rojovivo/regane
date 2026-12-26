@@ -546,6 +546,27 @@ footer p {
   max-width: 36rem;
 }
 
+.codigo {
+  display: grid;
+  gap: 0.5rem;
+  margin-top: 0.75rem;
+  font-size: 0.98rem;
+}
+
+.codigo h2 {
+  color: var(--tinta);
+  font-size: 1.1rem;
+  font-weight: 680;
+  letter-spacing: -0.015em;
+}
+
+.codigo a {
+  display: inline-block;
+  margin-right: 1.25rem;
+  padding-block: 0.35rem;
+  font-weight: 600;
+}
+
 @media (min-width: 40rem) {
   .clip {
     grid-template-columns: 13rem 1fr;
@@ -564,6 +585,10 @@ footer p {
   footer {
     grid-template-columns: 1fr auto;
     align-items: center;
+  }
+
+  .codigo {
+    grid-column: 1 / -1;
   }
 }
 
